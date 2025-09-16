@@ -1,0 +1,16 @@
+
+<div class="card">
+<div class="card-header">
+    <h2>Lista de Usuarios</h2>
+</div>
+<div class="card-body">
+ <button (click)="generarPDF()" [disabled]="this.cargando">
+    {{this.cargando ? 'Generar PDF' : 'Exportar PDF'}}
+ </button>
+ @if (lista_usuarios.length >0) {
+<div>
+    <p>Total: {{lista_usuarios}}
+    </p>
+</div>
+ }
+</div>
